@@ -1,0 +1,13 @@
+<resources>
+    <!--
+      Launch theme. This is what the system draws BEFORE Compose renders, so its
+      colors must match the app background or you get a flash. The -night variant
+      handles dark mode; Compose then applies the user's exact choice (incl. OLED).
+    -->
+    <style name="Theme.ExpenseTracker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F4F5F9</item>
+        <item name="android:navigationBarColor">#F4F5F9</item>
+        <item name="android:windowBackground">#F4F5F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
