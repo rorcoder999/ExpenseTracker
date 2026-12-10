@@ -41,3 +41,10 @@ landrop.config.json
 # os
 .DS_Store
 Thumbs.db
+
+# built APK/AAB -- generated from source; ship releases via GitHub Releases, not git history
+*.apk
+*.aab
+
+# Local assistant working files
+.claude/
